@@ -1,3 +1,5 @@
+# GitOps
+
 GitOps is een DevOps-beheermethodiek waarbij Git fungeert als centrale bron (Single Source of Truth) voor de gewenste configuratie van infrastructuur en applicaties.
 
 GitOps gebruikt declaratieve configuraties en automatische synchronisatie om systemen consistent te beheren.

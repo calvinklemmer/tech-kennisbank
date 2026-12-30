@@ -1,3 +1,5 @@
+# Ingress en reverse proxy
+
 Ingress en Reverse Proxy zijn technologieën waarmee inkomend netwerkverkeer naar de juiste applicaties en services wordt doorgestuurd.
 
 Een Reverse Proxy ontvangt verzoeken namens backendservers. Ingress is een Kubernetes-resource waarmee je HTTP(S)-routering naar services configureert, uitgevoerd door een Ingress Controller.

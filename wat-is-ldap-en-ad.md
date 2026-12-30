@@ -1,3 +1,5 @@
+# LDAP en Active Directory
+
 LDAP (Lightweight Directory Access Protocol) is een protocol waarmee applicaties gebruikers, groepen en andere gegevens in een directory kunnen opzoeken en beheren.
 
 Active Directory (AD) is de directorydienst van Microsoft voor centraal gebruikers-, computer- en toegangsbeheer binnen organisaties.

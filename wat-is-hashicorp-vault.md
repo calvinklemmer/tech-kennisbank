@@ -1,3 +1,5 @@
+# HashiCorp Vault
+
 HashiCorp Vault is een systeem voor het veilig opslaan, beheren en beschikbaar stellen van secrets zoals wachtwoorden, API-tokens, certificaten en encryptiesleutels.
 
 Vault wordt veel gebruikt in DevOps-, cloud- en Kubernetes-omgevingen.

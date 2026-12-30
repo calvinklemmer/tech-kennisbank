@@ -1,3 +1,5 @@
+# ELK Stack
+
 ELK Stack (Elasticsearch, Logstash en Kibana) is een platform voor centraal logbeheer, zoeken, analyseren en visualiseren van gegevens.
 
 ELK wordt veel gebruikt voor monitoring, troubleshooting en securityanalyse binnen IT- en DevOps-omgevingen.

@@ -1,3 +1,5 @@
+# SAML
+
 SAML (Security Assertion Markup Language) is een open standaard voor authenticatie en Single Sign-On (SSO) tussen verschillende systemen.
 
 SAML gebruikt XML om authenticatiegegevens veilig uit te wisselen tussen een Identity Provider (IdP) en een Service Provider (SP).

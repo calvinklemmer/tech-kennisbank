@@ -1,3 +1,5 @@
+# OpenID Connect
+
 OpenID Connect (OIDC) is een open standaard voor authenticatie, gebouwd boven op OAuth 2.0.
 
 OIDC maakt het mogelijk dat gebruikers veilig inloggen bij applicaties via een centrale Identity Provider (IdP), zoals Microsoft Entra ID of Google.

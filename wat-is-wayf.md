@@ -1,3 +1,5 @@
+# WAYF
+
 WAYF (Where Are You From) is een Identity Provider Discovery-mechanisme waarmee gebruikers kunnen kiezen via welke organisatie of Identity Provider (IdP) ze willen inloggen.
 
 WAYF wordt veel gebruikt binnen federatieve authenticatieomgevingen, bijvoorbeeld bij SURFconext en OpenConext.

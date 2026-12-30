@@ -1,3 +1,5 @@
+# OAuth 2.0
+
 OAuth 2.0 (Open Authorization) is een open standaard voor gedelegeerde autorisatie, waarmee applicaties beperkte toegang kunnen krijgen tot beveiligde resources zonder dat gebruikers hun wachtwoord hoeven te delen.
 
 OAuth 2.0 vormt ook de basis voor OpenID Connect (OIDC).

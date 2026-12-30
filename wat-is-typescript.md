@@ -1,3 +1,5 @@
+# TypeScript
+
 TypeScript is een open-source programmeertaal van Microsoft die JavaScript uitbreidt met statische typering (static typing).
 
 TypeScript wordt veel gebruikt bij moderne frontendframeworks zoals Angular en React.

@@ -1,3 +1,5 @@
+# kind
+
 kind (Kubernetes IN Docker) is een open-source tool waarmee lokale Kubernetes-clusters worden aangemaakt met containers als Kubernetes-nodes. kind ondersteunt onder andere Docker en Podman als containerprovider.
 
 kind wordt vooral gebruikt voor ontwikkeling, testen en CI/CD-pipelines, zonder dat een volledig Kubernetes-platform nodig is.

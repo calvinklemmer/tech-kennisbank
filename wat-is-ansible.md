@@ -1,3 +1,5 @@
+# Ansible
+
 Ansible is een open-source IT-automatiserings- en configuratiemanagementtool waarmee je servers, applicaties en infrastructuur geautomatiseerd kunt configureren en beheren.
 
 Ansible is grotendeels agentless: Linux-servers worden doorgaans via SSH beheerd en Windows-systemen via WinRM of PSRP.

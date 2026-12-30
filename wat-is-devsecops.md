@@ -1,3 +1,5 @@
+# DevSecOps
+
 DevSecOps (Development, Security & Operations) is een werkwijze waarbij informatiebeveiliging geïntegreerd wordt in het volledige softwareontwikkel- en beheerproces.
 
 DevSecOps bouwt voort op DevOps en zorgt ervoor dat security niet pas achteraf, maar vanaf het begin wordt meegenomen (Shift Left Security).

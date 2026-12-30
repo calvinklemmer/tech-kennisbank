@@ -1,3 +1,5 @@
+# Redis
+
 Redis (Remote Dictionary Server) is een snelle in-memory datastore waarmee gegevens voornamelijk in het werkgeheugen (RAM) worden opgeslagen en opgevraagd.
 
 Redis wordt veel gebruikt voor caching, sessiebeheer en snelle gegevensuitwisseling tussen applicaties.

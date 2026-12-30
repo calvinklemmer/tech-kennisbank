@@ -1,3 +1,5 @@
+# Terraform
+
 Terraform is een Infrastructure as Code (IaC)-tool van HashiCorp waarmee je infrastructuur geautomatiseerd kunt aanmaken, configureren en beheren.
 
 Terraform gebruikt de declaratieve configuratietaal HCL (HashiCorp Configuration Language).

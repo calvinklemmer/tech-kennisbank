@@ -1,3 +1,5 @@
+# Argo CD
+
 Argo CD is een open-source GitOps-tool voor Kubernetes waarmee applicaties automatisch worden uitgerold en gesynchroniseerd op basis van configuraties in Git.
 
 Argo CD controleert of de daadwerkelijke Kubernetes-omgeving overeenkomt met de gewenste configuratie in Git.

@@ -1,3 +1,5 @@
+# TLS en PKI
+
 TLS (Transport Layer Security) en PKI (Public Key Infrastructure) zijn technologieën voor het beveiligen van communicatie en het beheren van digitale identiteiten en certificaten.
 
 TLS zorgt voor versleutelde communicatie, terwijl PKI het vertrouwen in digitale certificaten organiseert.

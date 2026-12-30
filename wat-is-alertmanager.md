@@ -1,3 +1,5 @@
+# Alertmanager
+
 Alertmanager is een open-source alertmanagementsysteem dat onderdeel is van het Prometheus-ecosysteem. Het verwerkt waarschuwingen (alerts) die door Prometheus en andere compatibele systemen worden gegenereerd.
 
 Alertmanager zorgt ervoor dat meldingen op de juiste manier bij de juiste personen of systemen terechtkomen.

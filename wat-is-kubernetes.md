@@ -1,3 +1,5 @@
+# Kubernetes
+
 Kubernetes (K8s) is een open-source containerorkestratieplatform waarmee je containerapplicaties automatisch kunt uitrollen, beheren en schalen.
 
 Kubernetes wordt veel gebruikt om Docker- en andere OCI-compatibele containerimages in productieomgevingen uit te voeren.

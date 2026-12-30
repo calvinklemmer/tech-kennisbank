@@ -1,3 +1,5 @@
+# Dynatrace
+
 Dynatrace is een commercieel observability- en monitoringplatform waarmee je applicaties, servers, containers en infrastructuur centraal kunt bewaken en analyseren.
 
 Dynatrace wordt veel gebruikt binnen enterprise- en DevOps-omgevingen voor performance monitoring, troubleshooting en probleemdetectie.

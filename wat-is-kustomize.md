@@ -1,3 +1,5 @@
+# Kustomize
+
 Kustomize is een open-source configuratietool waarmee Kubernetes YAML-bestanden kunnen worden aangepast en hergebruikt, zonder de oorspronkelijke configuratie te wijzigen.
 
 Kustomize wordt veel gebruikt binnen Kubernetes-, DevOps- en GitOps-omgevingen en is geïntegreerd in `kubectl`.

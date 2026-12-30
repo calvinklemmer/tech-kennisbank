@@ -1,3 +1,5 @@
+# CI/CD
+
 CI/CD (Continuous Integration / Continuous Delivery of Deployment) is een DevOps-methodiek waarmee je het bouwen, testen en uitrollen van software automatiseert.
 
 CI/CD wordt veel gebruikt om softwarewijzigingen sneller, consistenter en betrouwbaarder naar productie te brengen.

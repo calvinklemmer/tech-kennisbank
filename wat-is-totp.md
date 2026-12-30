@@ -1,3 +1,5 @@
+# TOTP
+
 TOTP (Time-based One-Time Password) is een methode voor tweefactorauthenticatie (2FA/MFA) waarbij een tijdelijke, eenmalige toegangscode wordt gegenereerd op basis van de huidige tijd en een gedeelde geheime sleutel.
 
 TOTP wordt veel gebruikt als extra beveiligingslaag bij het aanmelden op applicaties.

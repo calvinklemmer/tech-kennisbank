@@ -1,3 +1,5 @@
+# Docker
+
 Docker is een open-source platform waarmee je applicaties kunt verpakken, distribueren en uitvoeren in containers.
 
 Een container bevat de applicatie en de benodigde dependencies, zodat deze consistent kan draaien op verschillende systemen.

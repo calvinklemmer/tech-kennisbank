@@ -1,3 +1,5 @@
+# NGINX
+
 NGINX (uitgesproken als engine-x) is een open-source webserver, reverse proxy en load balancer waarmee je HTTP(S)-verkeer kunt verwerken en doorsturen.
 
 NGINX bestaat nog steeds en wordt veel gebruikt binnen Linux-, DevOps- en Kubernetes-omgevingen.

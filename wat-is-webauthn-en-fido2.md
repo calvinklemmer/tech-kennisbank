@@ -1,3 +1,5 @@
+# WebAuthn en FIDO2
+
 WebAuthn (Web Authentication) en FIDO2 zijn standaarden voor veilige, phishingbestendige authenticatie, zowel zonder wachtwoord als in combinatie met andere authenticatiefactoren.
 
 Ze maken gebruik van public-keycryptografie en worden toegepast bij passkeys, biometrische authenticatie en fysieke beveiligingssleutels.

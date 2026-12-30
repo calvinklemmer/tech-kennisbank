@@ -1,3 +1,5 @@
+# npm
+
 npm (Node Package Manager) is de standaard package manager voor Node.js waarmee je JavaScript- en TypeScript-packages installeert, beheert en bijwerkt.
 
 npm wordt doorgaans samen met Node.js geïnstalleerd.

@@ -1,3 +1,5 @@
+# Angular
+
 Angular is een open-source frontendframework van Google voor het ontwikkelen van moderne, interactieve webapplicaties.
 
 Angular gebruikt voornamelijk TypeScript en is vooral geschikt voor grotere, gestructureerde applicaties.

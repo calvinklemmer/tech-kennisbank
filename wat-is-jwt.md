@@ -1,3 +1,5 @@
+# JWT
+
 JWT (JSON Web Token) is een gestandaardiseerd formaat voor het uitwisselen van informatie tussen systemen, bijvoorbeeld over de identiteit en toegangsrechten van een gebruiker.
 
 JWT wordt veel gebruikt bij OAuth 2.0 en OpenID Connect (OIDC).

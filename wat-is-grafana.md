@@ -1,3 +1,5 @@
+# Grafana
+
 Grafana is een open-source observability- en visualisatieplatform waarmee je metrics, logs en traces uit verschillende databronnen kunt analyseren en weergeven in dashboards. De gegevens worden doorgaans opgeslagen in gekoppelde systemen, zoals Prometheus, Loki of Tempo.
 
 Grafana wordt veel gebruikt binnen Kubernetes-, DevOps- en monitoringomgevingen.

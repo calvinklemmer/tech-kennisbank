@@ -1,3 +1,5 @@
+# OpenConext
+
 OpenConext is een open-source Identity Federation-platform waarmee gebruikers via hun eigen organisatie veilig kunnen inloggen bij applicaties en diensten van andere organisaties.
 
 OpenConext wordt onder andere gebruikt als technologie achter federatieve authenticatieomgevingen zoals SURFconext.

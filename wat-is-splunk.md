@@ -1,3 +1,5 @@
+# Splunk
+
 Splunk is een commercieel platform voor het verzamelen, doorzoeken, analyseren en monitoren van machinegegevens, zoals logs, events en securitymeldingen.
 
 Splunk wordt veel gebruikt binnen IT Operations, DevOps en cybersecurity, onder andere als SIEM-platform (Security Information and Event Management).

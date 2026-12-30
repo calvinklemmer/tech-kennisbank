@@ -1,3 +1,5 @@
+# Vite
+
 Vite (uitgesproken als viet, Frans voor 'snel') is een moderne, open-source frontend-buildtool en developmentserver voor JavaScript- en TypeScript-projecten.
 
 Vite wordt onder andere gebruikt bij React, Vue en Svelte. Ook Angular gebruikt Vite-technologie in zijn moderne ontwikkeltooling, maar beheert deze integratie doorgaans via de Angular CLI.

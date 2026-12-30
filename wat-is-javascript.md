@@ -1,3 +1,5 @@
+# JavaScript
+
 JavaScript (JS) is een programmeertaal waarmee interactieve websites, webapplicaties en serversoftware worden ontwikkeld.
 
 JavaScript wordt rechtstreeks uitgevoerd door webbrowsers en kan via Node.js ook buiten de browser draaien.

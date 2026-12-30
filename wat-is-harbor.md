@@ -1,3 +1,5 @@
+# Harbor
+
 Harbor is een open-source container registry waarmee je containerimages en andere OCI-artifacts centraal kunt opslaan, beheren en beveiligen.
 
 Harbor wordt veel gebruikt in enterprise- en Kubernetes-omgevingen als alternatief voor publieke registries zoals Docker Hub.

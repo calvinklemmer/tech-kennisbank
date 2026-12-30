@@ -1,3 +1,5 @@
+# Prometheus
+
 Prometheus is een open-source monitoring- en alertingplatform waarmee je prestatiegegevens (metrics) van applicaties, servers en infrastructuur verzamelt en analyseert.
 
 Prometheus wordt veel gebruikt binnen Kubernetes- en DevOps-omgevingen.

@@ -1,3 +1,5 @@
+# OpenTelemetry
+
 OpenTelemetry (OTel) is een open-source observability-framework waarmee je telemetrygegevens van applicaties en infrastructuur gestandaardiseerd kunt verzamelen, verwerken en exporteren.
 
 OpenTelemetry is vendor-neutraal en wordt gebruikt binnen DevOps-, Kubernetes- en cloudomgevingen. Het biedt standaarden en hulpmiddelen voor telemetry, maar is zelf geen volledige monitoring- of opslagbackend.
